@@ -7,7 +7,7 @@ Aplicació en Java amb arquitectura **MVC (Model-Vista-Controlador)** per import
 
 ---
 
-## 🏗️ Arquitectura del Projecte (MVC)
+##  Arquitectura del Projecte (MVC)
 * **Model (`com.fisiofino.model`):** Classes POJO `Pacient` i `MalaltiaPacient` que representen les entitats de la base de dades[cite: 3].
 * **Vista (`com.fisiofino.vista`):** `MenuView` gestiona la interacció per consola mitjançant `BufferedReader`[cite: 3].
 * **Controlador (`com.fisiofino.controlador`):** `Controller` orquestra el flux entre la vista, la lectura XML (`LectorXML`) i l'accés a dades (`GestioPacients`)[cite: 3].
@@ -15,7 +15,7 @@ Aplicació en Java amb arquitectura **MVC (Model-Vista-Controlador)** per import
 
 ---
 
-## 💡 Millora Opcional: Anàlisi i Proposta de Millora del Model Relacional
+##  Millora Opcional: Anàlisi i Proposta de Millora del Model Relacional
 
 Actualment, l'esquema de la base de dades consta de tres taules (`Patient`, `Disease` i `Patient_disease`)[cite: 3]. Després d'analitzar la riquesa de les dades que conté el fitxer `pacientes_bluebutton.xml`, s'identifiquen diverses limitacions de normalització i pèrdua d'informació que es resoldrien amb les millores següents[cite: 3]:
 
