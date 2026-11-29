@@ -3,7 +3,7 @@
 Aplicació en Java amb arquitectura **MVC (Model-Vista-Controlador)** per importar historials clínics en format XML (*Blue Button*) mitjançant **DOM** i gestionar-los en una base de dades **PostgreSQL** utilitzant **JDBC** i un pool de connexions **HikariCP**.
 
 ## 🎥 Vídeo explicatiu
-👉 **[Fes clic aquí per veure el vídeo de la pràctica](PON_AQUÍ_EL_ENLACE_DE_TU_VÍDEO)**
+👉 **[Fes clic aquí per veure el vídeo de la pràctica](https://drive.google.com/file/d/151X1u1a-aIVsPfQIHjQBVhA-_pKZKdim/view?usp=sharing)**
 
 ---
 
